@@ -122,6 +122,8 @@ body.no-db.m-recv .stagebar{bottom:max(80px,calc(env(safe-area-inset-bottom) + 6
 #r-mine{text-decoration:none;border-color:rgba(236,196,100,.75);color:var(--gold2)}
 .pbar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:center;gap:12px;align-items:center;padding:8px 12px;background:var(--gold);color:var(--ink);font-weight:600;font-size:14px}
 .pbar button{text-decoration:underline;text-underline-offset:3px}
+/* the friend's view shows only Open / Close */
+#r-mine,#r-back{display:none!important}
 /* dialogs */
 .modal{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:18px;background:rgba(4,10,7,.66)}
 .modal section{width:min(540px,100%);max-height:100%;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px 24px 22px;box-shadow:0 24px 70px rgba(0,0,0,.6)}
